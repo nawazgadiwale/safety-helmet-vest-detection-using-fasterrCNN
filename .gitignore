@@ -1,0 +1,57 @@
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# -----------------------------
+# Virtual environment
+# -----------------------------
+venv/
+env/
+ENV/
+.venv/
+.idea/
+.vscode/
+
+# -----------------------------
+# PyTorch / Deep Learning
+# -----------------------------
+# Saved models / checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# -----------------------------
+# Dataset / Images
+# -----------------------------
+data/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.xml
+*.json
+
+# -----------------------------
+# Logs
+# -----------------------------
+*.log
+
+# -----------------------------
+# Jupyter Notebook checkpoints
+# -----------------------------
+.ipynb_checkpoints/
+
+# -----------------------------
+# OS specific
+# -----------------------------
+.DS_Store
+Thumbs.db
